@@ -1,0 +1,72 @@
+{
+    "Zhen Huan": {
+        "front": {
+            "path": ".working_dir\\script2video_Camel\\20251130_022715\\character_portraits\\0_Zhen Huan\\front.png",
+            "description": "A front view portrait of Zhen Huan."
+        },
+        "side": {
+            "path": ".working_dir\\script2video_Camel\\20251130_022715\\character_portraits\\0_Zhen Huan\\side.png",
+            "description": "A side view portrait of Zhen Huan."
+        },
+        "back": {
+            "path": ".working_dir\\script2video_Camel\\20251130_022715\\character_portraits\\0_Zhen Huan\\back.png",
+            "description": "A back view portrait of Zhen Huan."
+        }
+    },
+    "Xia Yuejing": {
+        "front": {
+            "path": ".working_dir\\script2video_Camel\\20251130_022715\\character_portraits\\4_Xia Yuejing\\front.png",
+            "description": "A front view portrait of Xia Yuejing."
+        },
+        "side": {
+            "path": ".working_dir\\script2video_Camel\\20251130_022715\\character_portraits\\4_Xia Yuejing\\side.png",
+            "description": "A side view portrait of Xia Yuejing."
+        },
+        "back": {
+            "path": ".working_dir\\script2video_Camel\\20251130_022715\\character_portraits\\4_Xia Yuejing\\back.png",
+            "description": "A back view portrait of Xia Yuejing."
+        }
+    },
+    "An Lingrong": {
+        "front": {
+            "path": ".working_dir\\script2video_Camel\\20251130_022715\\character_portraits\\3_An Lingrong\\front.png",
+            "description": "A front view portrait of An Lingrong."
+        },
+        "side": {
+            "path": ".working_dir\\script2video_Camel\\20251130_022715\\character_portraits\\3_An Lingrong\\side.png",
+            "description": "A side view portrait of An Lingrong."
+        },
+        "back": {
+            "path": ".working_dir\\script2video_Camel\\20251130_022715\\character_portraits\\3_An Lingrong\\back.png",
+            "description": "A back view portrait of An Lingrong."
+        }
+    },
+    "Shen Meizhuang": {
+        "front": {
+            "path": ".working_dir\\script2video_Camel\\20251130_022715\\character_portraits\\1_Shen Meizhuang\\front.png",
+            "description": "A front view portrait of Shen Meizhuang."
+        },
+        "side": {
+            "path": ".working_dir\\script2video_Camel\\20251130_022715\\character_portraits\\1_Shen Meizhuang\\side.png",
+            "description": "A side view portrait of Shen Meizhuang."
+        },
+        "back": {
+            "path": ".working_dir\\script2video_Camel\\20251130_022715\\character_portraits\\1_Shen Meizhuang\\back.png",
+            "description": "A back view portrait of Shen Meizhuang."
+        }
+    },
+    "Emperor": {
+        "front": {
+            "path": ".working_dir\\script2video_Camel\\20251130_022715\\character_portraits\\2_Emperor\\front.png",
+            "description": "A front view portrait of Emperor."
+        },
+        "side": {
+            "path": ".working_dir\\script2video_Camel\\20251130_022715\\character_portraits\\2_Emperor\\side.png",
+            "description": "A side view portrait of Emperor."
+        },
+        "back": {
+            "path": ".working_dir\\script2video_Camel\\20251130_022715\\character_portraits\\2_Emperor\\back.png",
+            "description": "A back view portrait of Emperor."
+        }
+    }
+}

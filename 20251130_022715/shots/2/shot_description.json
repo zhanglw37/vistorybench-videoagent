@@ -1,0 +1,20 @@
+{
+    "idx": 2,
+    "is_last": false,
+    "cam_idx": 2,
+    "visual_desc": "Zhen Huan and Shen Meizhuang stand beneath the red walls. Zhen Huan wears a light green palace dress, her expression calm, while Shen Meizhuang is dressed in ornate attire, looking slightly nervous.\nSetting: Daytime, beneath the red walls of the Forbidden City. Sunlight filters through the leaves, casting dappled shadows. The red walls appear towering and majestic. The candidates stand in a row, their expressions tense.\nCamera: Full shot, eye level shot",
+    "variation_type": "small",
+    "variation_reason": "Compared to the first frame, there are no changes in the composition, character positions, or expressions in the last frame. The shot is entirely static, thus the variation type is small.",
+    "ff_desc": "A full, eye-level shot captures a daytime scene beneath the towering red walls of the Forbidden City. Sunlight filters through leaves, casting dappled shadows on the ground. Two young women stand in the frame; one, Zhen Huan, wearing a light green palace dress, has a calm expression. The other, Shen Meizhuang, dressed in ornate attire, appears slightly nervous. In the background, other candidates are visible standing in a tense row.",
+    "ff_vis_char_idxs": [
+        0,
+        1
+    ],
+    "lf_desc": "A full, eye-level shot shows the same daytime scene beneath the towering red walls of the Forbidden City. The lighting and dappled shadows are unchanged. The two young women remain in their static positions; Zhen Huan, in her light green dress, maintains a calm expression, and Shen Meizhuang, in her ornate attire, still looks nervous. The row of tense candidates in the background has not moved.",
+    "lf_vis_char_idxs": [
+        0,
+        1
+    ],
+    "motion_desc": "The camera is static. There is no movement from any of the characters or elements within the frame throughout the shot. The woman in the light green dress and the woman in ornate attire remain standing still with unchanged expressions.",
+    "audio_desc": ""
+}

@@ -1,0 +1,189 @@
+[
+    {
+        "idx": 0,
+        "active_shot_idxs": [
+            0
+        ],
+        "parent_cam_idx": null,
+        "parent_shot_idx": null,
+        "reason": null,
+        "is_parent_fully_covers_child": null,
+        "missing_info": null
+    },
+    {
+        "idx": 1,
+        "active_shot_idxs": [
+            1
+        ],
+        "parent_cam_idx": 0,
+        "parent_shot_idx": 0,
+        "reason": "Dependency detected via visual continuity analysis",
+        "is_parent_fully_covers_child": null,
+        "missing_info": null
+    },
+    {
+        "idx": 2,
+        "active_shot_idxs": [
+            2
+        ],
+        "parent_cam_idx": 1,
+        "parent_shot_idx": 1,
+        "reason": "Dependency detected via visual continuity analysis",
+        "is_parent_fully_covers_child": null,
+        "missing_info": null
+    },
+    {
+        "idx": 3,
+        "active_shot_idxs": [
+            3
+        ],
+        "parent_cam_idx": 2,
+        "parent_shot_idx": 2,
+        "reason": "Dependency detected via visual continuity analysis",
+        "is_parent_fully_covers_child": null,
+        "missing_info": null
+    },
+    {
+        "idx": 4,
+        "active_shot_idxs": [
+            4
+        ],
+        "parent_cam_idx": 3,
+        "parent_shot_idx": 3,
+        "reason": "Dependency detected via visual continuity analysis",
+        "is_parent_fully_covers_child": null,
+        "missing_info": null
+    },
+    {
+        "idx": 5,
+        "active_shot_idxs": [
+            5
+        ],
+        "parent_cam_idx": 4,
+        "parent_shot_idx": 4,
+        "reason": "Dependency detected via visual continuity analysis",
+        "is_parent_fully_covers_child": null,
+        "missing_info": null
+    },
+    {
+        "idx": 6,
+        "active_shot_idxs": [
+            6
+        ],
+        "parent_cam_idx": 5,
+        "parent_shot_idx": 5,
+        "reason": "Dependency detected via visual continuity analysis",
+        "is_parent_fully_covers_child": null,
+        "missing_info": null
+    },
+    {
+        "idx": 7,
+        "active_shot_idxs": [
+            7
+        ],
+        "parent_cam_idx": 6,
+        "parent_shot_idx": 6,
+        "reason": "Dependency detected via visual continuity analysis",
+        "is_parent_fully_covers_child": null,
+        "missing_info": null
+    },
+    {
+        "idx": 8,
+        "active_shot_idxs": [
+            8
+        ],
+        "parent_cam_idx": 7,
+        "parent_shot_idx": 7,
+        "reason": "Dependency detected via visual continuity analysis",
+        "is_parent_fully_covers_child": null,
+        "missing_info": null
+    },
+    {
+        "idx": 9,
+        "active_shot_idxs": [
+            9
+        ],
+        "parent_cam_idx": 8,
+        "parent_shot_idx": 8,
+        "reason": "Dependency detected via visual continuity analysis",
+        "is_parent_fully_covers_child": null,
+        "missing_info": null
+    },
+    {
+        "idx": 10,
+        "active_shot_idxs": [
+            10
+        ],
+        "parent_cam_idx": 9,
+        "parent_shot_idx": 9,
+        "reason": "Dependency detected via visual continuity analysis",
+        "is_parent_fully_covers_child": null,
+        "missing_info": null
+    },
+    {
+        "idx": 11,
+        "active_shot_idxs": [
+            11
+        ],
+        "parent_cam_idx": 10,
+        "parent_shot_idx": 10,
+        "reason": "Dependency detected via visual continuity analysis",
+        "is_parent_fully_covers_child": null,
+        "missing_info": null
+    },
+    {
+        "idx": 12,
+        "active_shot_idxs": [
+            12
+        ],
+        "parent_cam_idx": 11,
+        "parent_shot_idx": 11,
+        "reason": "Dependency detected via visual continuity analysis",
+        "is_parent_fully_covers_child": null,
+        "missing_info": null
+    },
+    {
+        "idx": 13,
+        "active_shot_idxs": [
+            13
+        ],
+        "parent_cam_idx": 12,
+        "parent_shot_idx": 12,
+        "reason": "Dependency detected via visual continuity analysis",
+        "is_parent_fully_covers_child": null,
+        "missing_info": null
+    },
+    {
+        "idx": 14,
+        "active_shot_idxs": [
+            14
+        ],
+        "parent_cam_idx": 13,
+        "parent_shot_idx": 13,
+        "reason": "Dependency detected via visual continuity analysis",
+        "is_parent_fully_covers_child": null,
+        "missing_info": null
+    },
+    {
+        "idx": 15,
+        "active_shot_idxs": [
+            15
+        ],
+        "parent_cam_idx": 14,
+        "parent_shot_idx": 14,
+        "reason": "Dependency detected via visual continuity analysis",
+        "is_parent_fully_covers_child": null,
+        "missing_info": null
+    },
+    {
+        "idx": 16,
+        "active_shot_idxs": [
+            16
+        ],
+        "parent_cam_idx": 15,
+        "parent_shot_idx": 15,
+        "reason": "Dependency detected via visual continuity analysis",
+        "is_parent_fully_covers_child": null,
+        "missing_info": null
+    }
+]

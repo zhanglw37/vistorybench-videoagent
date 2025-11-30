@@ -7,7 +7,7 @@ core:
     pretrain: data/pretrain
     results: data/bench_results
   runtime:
-    device: cuda
+    device: cpu  # Changed to cpu for Mac without CUDA
 
 evaluators:
   prompt_align:

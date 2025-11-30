@@ -1,0 +1,20 @@
+{
+    "idx": 15,
+    "is_last": false,
+    "cam_idx": 15,
+    "visual_desc": "Zhen Huan and Shen Meizhuang walk out of the palace. Zhen Huan's expression is complex, while Shen Meizhuang holds her hand, looking concerned as she comforts her softly.\nSetting: Daytime, outside the Yunyi Hall of the Changchun Palace. The sunlight is bright, and the palace's shadows fall on the ground, creating a cool shade.\nCamera: Medium shot, eye level shot",
+    "variation_type": "small",
+    "variation_reason": "Compared to the first frame, the last frame only shows a change in the characters' positions as they walk forward, with no significant change in composition, shot scale, or the introduction of new elements. Thus, the variation type is small.",
+    "ff_desc": "Medium shot at eye level. Outside the Yunyi Hall, two women are just stepping out of the palace entrance. The sunlight is bright, casting distinct shadows on the ground. The woman on the left, in a plain lavender palace dress, faces forward with a complex, troubled expression. The woman on the right, in a rose-purple palace dress, holds the first woman's hand and looks at her with a concerned expression.",
+    "ff_vis_char_idxs": [
+        0,
+        1
+    ],
+    "lf_desc": "Medium shot at eye level. The two women have walked a few steps away from the palace entrance, now more in the open courtyard area. The sunlight and shadows are consistent. The woman in the lavender dress still looks forward with a complex expression. The woman in the rose-purple dress continues to hold her hand and look at her with concern, her lips slightly parted as if speaking softly.",
+    "lf_vis_char_idxs": [
+        0,
+        1
+    ],
+    "motion_desc": "The camera maintains a steady medium shot, possibly with a slight follow or track to keep the two women centered as they move. The woman in the plain lavender palace dress walks forward. The woman in the rose-purple palace dress walks beside her, holding her hand, continuously looking at her with a concerned expression and moving her lips as if comforting her softly.",
+    "audio_desc": ""
+}

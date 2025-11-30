@@ -1,0 +1,20 @@
+{
+    "idx": 12,
+    "is_last": false,
+    "cam_idx": 12,
+    "visual_desc": "Shen Meizhuang kneels before the Emperor, answering his questions with composure. The Emperor nods slightly, showing satisfaction.\nSetting: Daytime, inside the Yunyi Hall of the Changchun Palace. The hall is resplendent, with the Emperor seated on the dragon throne, a beaded curtain obscuring his face.\nCamera: Medium close up, eye level shot",
+    "variation_type": "small",
+    "variation_reason": "The camera is static and the composition remains unchanged. The only movement is a slight nod from one character, representing a very minor change within the frame.",
+    "ff_desc": "Medium close-up, eye-level shot inside the resplendent Yunyi Hall. Shen Meizhuang is kneeling on the floor, facing towards the elevated dragon throne. She holds a composed and dignified posture. In the background, the Emperor is seated on the throne, listening. His face is partially obscured by a beaded curtain.",
+    "ff_vis_char_idxs": [
+        1,
+        2
+    ],
+    "lf_desc": "Medium close-up, eye-level shot inside the resplendent Yunyi Hall. Shen Meizhuang remains kneeling on the floor, facing the throne, maintaining her composed posture. In the background, the Emperor is seated on the throne, head slightly lowered in a nod, showing a satisfied expression. His face remains partially obscured by the beaded curtain.",
+    "lf_vis_char_idxs": [
+        1,
+        2
+    ],
+    "motion_desc": "The camera is static. The young girl in the rose-purple palace dress remains kneeling with composure while answering questions. The middle-aged monarch in the bright yellow dragon robe, seated on the throne, nods his head slightly, expressing satisfaction.",
+    "audio_desc": ""
+}

@@ -1,0 +1,20 @@
+{
+    "idx": 14,
+    "is_last": false,
+    "cam_idx": 14,
+    "visual_desc": "Zhen Huan lifts her head, her expression calm. The Emperor nods slightly.\nSetting: Daytime, inside the Yunyi Hall of the Changchun Palace. The hall is resplendent, with the Emperor seated on the dragon throne, a beaded curtain obscuring his face.\nCamera: Close up, eye level shot",
+    "variation_type": "small",
+    "variation_reason": "Compared to the first frame, the last frame only shows minor changes in the characters' postures and expressions within a static composition. Therefore, the variation type is small.",
+    "ff_desc": "Close-up, eye-level shot. A young woman in a plain lavender palace dress has her head lowered, looking downwards. In the background, the resplendent hall is visible, with a man in a bright yellow dragon robe seated on a throne, his face partially obscured by a beaded curtain.",
+    "ff_vis_char_idxs": [
+        0,
+        2
+    ],
+    "lf_desc": "Close-up, eye-level shot. The young woman in the plain lavender palace dress now has her head lifted, looking forward with a calm expression. In the background, the man in the bright yellow dragon robe is seated on the throne, his head slightly tilted downwards in a nodded position.",
+    "lf_vis_char_idxs": [
+        0,
+        2
+    ],
+    "motion_desc": "Static camera. The woman in the plain lavender palace dress lifts her head to look forward, her expression remaining calm. The man in the bright yellow dragon robe, seated in the background, performs a slight nod.",
+    "audio_desc": ""
+}

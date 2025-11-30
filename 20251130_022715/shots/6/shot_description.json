@@ -1,0 +1,20 @@
+{
+    "idx": 6,
+    "is_last": false,
+    "cam_idx": 6,
+    "visual_desc": "Zhen Huan and Shen Meizhuang stand side by side. Shen Meizhuang wears an ornate palace dress with a gold phoenix headpiece, exuding confidence. Zhen Huan, dressed in a light green palace dress, appears calm, the two forming a striking contrast.\nSetting: Daytime, outside the Yunyi Hall of the Changchun Palace. The palace's shadows fall on the ground, creating a cool shade.\nCamera: Medium shot, eye level shot",
+    "variation_type": "small",
+    "variation_reason": "This is a static shot with no camera movement or character action. The composition remains identical from the first to the last frame, resulting in minimal change, thus categorized as small.",
+    "ff_desc": "Medium, eye-level shot. During the day, outside the Yunyi Hall of the Changchun Palace, Zhen Huan and Shen Meizhuang stand side by side. Zhen Huan is dressed in a light green palace dress, her expression calm. Shen Meizhuang wears an ornate palace dress with a gold phoenix headpiece, her posture exuding confidence. The palace casts distinct shadows on the ground, creating a cool, shaded area in the composition.",
+    "ff_vis_char_idxs": [
+        0,
+        1
+    ],
+    "lf_desc": "Medium, eye-level shot. The composition is identical to the first frame. Zhen Huan and Shen Meizhuang remain standing side by side outside the palace. Zhen Huan is still in her light green dress with a calm demeanor, and Shen Meizhuang maintains her confident stance in her ornate attire. The lighting and shadows are unchanged.",
+    "lf_vis_char_idxs": [
+        0,
+        1
+    ],
+    "motion_desc": "Static shot. There is no camera movement. The woman in the light green palace dress and the woman in the ornate palace dress with a gold phoenix headpiece remain still, holding their positions and expressions throughout the shot.",
+    "audio_desc": ""
+}

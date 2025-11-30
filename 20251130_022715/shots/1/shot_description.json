@@ -1,0 +1,24 @@
+{
+    "idx": 1,
+    "is_last": false,
+    "cam_idx": 1,
+    "visual_desc": "The candidates stand in small groups, dressed in ornate attire, sunlight casting dappled shadows on them.\nSetting: Daytime, outside the Forbidden City square. The sky is clear blue, the sun is bright, and the red walls and yellow-tiled palace appear especially magnificent under the sunlight. The square is filled with candidates, creating a tense and solemn atmosphere.\nCamera: Wide shot, high-angle shot",
+    "variation_type": "small",
+    "variation_reason": "This is a static establishing shot with no camera movement or movement from any elements within the frame. The first and last frames are identical, thus the variation is small.",
+    "ff_desc": "A high-angle wide shot of the Forbidden City square on a bright, sunny day. The sky is a clear blue. The magnificent red walls and yellow-tiled palace architecture are visible in the background. The square is filled with numerous candidates for the imperial harem, all dressed in ornate attire. They stand still in small, separate groups, with dappled sunlight casting shadows on them. The overall atmosphere is tense and solemn.",
+    "ff_vis_char_idxs": [
+        0,
+        1,
+        3,
+        4
+    ],
+    "lf_desc": "A high-angle wide shot of the Forbidden City square on a bright, sunny day. The sky is a clear blue. The magnificent red walls and yellow-tiled palace architecture are visible in the background. The square is filled with numerous candidates for the imperial harem, all dressed in ornate attire. They stand still in small, separate groups, with dappled sunlight casting shadows on them. The overall atmosphere is tense and solemn.",
+    "lf_vis_char_idxs": [
+        0,
+        1,
+        3,
+        4
+    ],
+    "motion_desc": "Static camera. All elements within the frame are motionless. The candidates remain standing still in their groups.",
+    "audio_desc": ""
+}

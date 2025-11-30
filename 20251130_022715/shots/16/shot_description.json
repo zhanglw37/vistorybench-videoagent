@@ -1,0 +1,18 @@
+{
+    "idx": 16,
+    "is_last": true,
+    "cam_idx": 16,
+    "visual_desc": "Zhen Huan stands in the square, looking back at the Forbidden City, her expression complex, her heart filled with mixed emotions.\nSetting: Daytime, the square of the Forbidden City. The sunlight is bright, and the red walls and yellow-tiled palace appear especially magnificent under the sunlight.\nCamera: Wide shot, reverse shot",
+    "variation_type": "small",
+    "variation_reason": "This is a static shot with no camera movement or significant character action. The only change is a subtle shift in the character's facial expression, resulting in a small variation.",
+    "ff_desc": "A wide, reverse shot captures a young woman from the back as she stands in the vast, sunlit square of the Forbidden City. The magnificent architecture, with its red walls and yellow-tiled roofs, fills the background under bright daylight. She is positioned looking back towards the palace complex.",
+    "ff_vis_char_idxs": [
+        0
+    ],
+    "lf_desc": "A wide, reverse shot captures a young woman from the back as she stands in the vast, sunlit square of the Forbidden City. The magnificent architecture, with its red walls and yellow-tiled roofs, fills the background under bright daylight. She remains in the same position, looking back towards the palace complex with a complex expression.",
+    "lf_vis_char_idxs": [
+        0
+    ],
+    "motion_desc": "The camera is static. The young woman in the plain lavender palace dress remains motionless, her gaze fixed on the Forbidden City. Her expression subtly shifts, reflecting a mix of complex emotions.",
+    "audio_desc": ""
+}

@@ -1,0 +1,20 @@
+{
+    "idx": 5,
+    "is_last": false,
+    "cam_idx": 5,
+    "visual_desc": "Zhen Huan and Shen Meizhuang stand outside the hall, looking slightly nervous as they await their turn to enter and meet the Emperor.\nSetting: Daytime, outside the Yunyi Hall of the Changchun Palace. The palace is resplendent, and the candidates are divided into groups, waiting to enter the hall.\nCamera: Medium long shot, high-angle shot",
+    "variation_type": "small",
+    "variation_reason": "This is a static shot with no camera movement or significant changes in character positions. The variation is minimal, limited to the characters' subtle expressions of nervousness.",
+    "ff_desc": "High-angle medium long shot. Outside the resplendent Yunyi Hall, two young women stand amidst a group of other candidates. The one in a plain lavender palace dress and the one in a rose-purple palace dress are positioned together, both facing towards the hall with nervous expressions.",
+    "ff_vis_char_idxs": [
+        0,
+        1
+    ],
+    "lf_desc": "High-angle medium long shot. Outside the resplendent Yunyi Hall, the two young women remain in their positions among the other candidates. The one in the lavender dress and the one in the rose-purple dress continue to stand, still facing the hall, their nervous demeanors unchanged.",
+    "lf_vis_char_idxs": [
+        0,
+        1
+    ],
+    "motion_desc": "The camera is static. The woman in the plain lavender palace dress and the woman in the rose-purple palace dress remain standing in place, with only subtle shifts in posture or facial expressions reflecting their nervousness as they wait.",
+    "audio_desc": ""
+}

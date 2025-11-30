@@ -14,11 +14,30 @@ def aesthetic_predictor_v2_5(
 
     encoder_model_name_path = f'{pretrain_path}/{encoder_model_name}'
 
-    model = AestheticPredictorV2p5Model.from_pretrained(
-        encoder_model_name_path, *args, **kwargs, local_files_only=True)
-
-    processor = SiglipImageProcessor.from_pretrained(
-        encoder_model_name_path, *args, **kwargs, local_files_only=True)
+    # Try local first, fall back to ModelScope download (for users in China)
+    import os
+    if os.path.exists(encoder_model_name_path):
+        model = AestheticPredictorV2p5Model.from_pretrained(
+            encoder_model_name_path, *args, **kwargs, local_files_only=True)
+        processor = SiglipImageProcessor.from_pretrained(
+            encoder_model_name_path, *args, **kwargs, local_files_only=True)
+    else:
+        # Try downloading from ModelScope (魔搭社区) first, fallback to HuggingFace
+        try:
+            from modelscope import snapshot_download
+            print(f"Downloading model from ModelScope: {encoder_model_name}")
+            # Download to cache directory
+            cache_dir = os.path.expanduser("~/.cache/modelscope/hub")
+            model_dir = snapshot_download(f"AI-ModelScope/{encoder_model_name.split('/')[-1]}", cache_dir=cache_dir)
+            model = AestheticPredictorV2p5Model.from_pretrained(model_dir, *args, **kwargs)
+            processor = SiglipImageProcessor.from_pretrained(model_dir, *args, **kwargs)
+        except Exception as e:
+            print(f"ModelScope download failed: {e}. Trying HuggingFace...")
+            # Fallback to HuggingFace
+            model = AestheticPredictorV2p5Model.from_pretrained(
+                encoder_model_name, *args, **kwargs)
+            processor = SiglipImageProcessor.from_pretrained(
+                encoder_model_name, *args, **kwargs)
 
     state_dict = load_apv2p5_state_dict(predictor_name_or_path)
     model.layers.load_state_dict(state_dict)

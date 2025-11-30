@@ -1,0 +1,18 @@
+{
+    "idx": 4,
+    "is_last": false,
+    "cam_idx": 4,
+    "visual_desc": "Zhen Huan lowers her head slightly, her expression serene, her hands clasped in front of her, her gaze fixed on the ground, filled with anticipation.\nSetting: Daytime, the square of the Forbidden City. Sunlight filters through the leaves, casting dappled shadows. The candidates look tense as they await their audience with the Emperor.\nCamera: Medium close up, eye level shot",
+    "variation_type": "small",
+    "variation_reason": "The camera is static and the shot composition remains unchanged. The only movement is a minor change in the character's posture (lowering her head) and gaze, resulting in a small variation.",
+    "ff_desc": "Medium close-up, eye-level shot. In the sun-dappled square of the Forbidden City, Zhen Huan stands with her head held up, her hands clasped in front of her. Her expression is serene with a hint of anticipation as she looks forward. Other tense candidates are visible in the blurred background.",
+    "ff_vis_char_idxs": [
+        0
+    ],
+    "lf_desc": "Medium close-up, eye-level shot. In the same setting, Zhen Huan now has her head lowered slightly. Her hands are still clasped in front of her, and her serene, anticipatory gaze is fixed on the ground.",
+    "lf_vis_char_idxs": [
+        0
+    ],
+    "motion_desc": "Static camera. The young woman in the plain lavender palace dress slightly lowers her head, her gaze shifting downwards to fix on the ground. Her expression remains serene and anticipatory throughout the movement.",
+    "audio_desc": ""
+}

@@ -160,7 +160,7 @@ class CIDSEvaluator(BaseEvaluator):
             # Correctly reference the config within the bench/content directory
             gd_config = os.path.join(os.path.dirname(__file__), 'GroundingDINO_SwinT_OGC.py')
             gd_weights = pretrain_path / 'groundingdino/weights/groundingdino_swint_ogc.pth'
-            self.dino = load_model(str(gd_config), str(gd_weights)).to(device)
+            self.dino = load_model(str(gd_config), str(gd_weights), device=str(device)).to(device)
             print("GroundingDINO model loaded successfully")
         except Exception as e:
             print(f"Could not load GroundingDINO model: {e}")
@@ -184,8 +184,9 @@ class CIDSEvaluator(BaseEvaluator):
         # Load ArcFace
         try:
             arc_name = "antelopev2"
-            arc_providers = ['CUDAExecutionProvider']
-            ctx_id = 0
+            # Use CPU provider on Mac, CUDA on GPU systems
+            arc_providers = ['CPUExecutionProvider'] if device.type == 'cpu' else ['CUDAExecutionProvider', 'CPUExecutionProvider']
+            ctx_id = -1 if device.type == 'cpu' else 0
             det0 = self.arcface_det_thresh_initial
             self.arcface = insightface.app.FaceAnalysis(root=pretrain_path / 'insightface', name=arc_name, providers=arc_providers)
             self.arcface.prepare(ctx_id=ctx_id, det_thresh=det0)
@@ -508,6 +509,7 @@ class CIDSEvaluator(BaseEvaluator):
                     caption=inp_cap,
                     box_threshold=box_threshold,
                     text_threshold=text_threshold,
+                    device=str(self.device),
                 )
             annotated_frame = annotate(image_source=image_source, boxes=boxes, logits=logits, phrases=phrases)
             return boxes, logits, phrases, annotated_frame

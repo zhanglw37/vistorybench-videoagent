@@ -1,0 +1,20 @@
+{
+    "idx": 13,
+    "is_last": false,
+    "cam_idx": 13,
+    "visual_desc": "Zhen Huan kneels before the Emperor, reciting poetry with a calm expression. The Emperor looks up slightly, his gaze fixed on her.\nSetting: Daytime, inside the Yunyi Hall of the Changchun Palace. The hall is resplendent, with the Emperor seated on the dragon throne, a beaded curtain obscuring his face.\nCamera: Medium close up, eye level shot",
+    "variation_type": "small",
+    "variation_reason": "The shot is static, and the composition remains unchanged. The only movements are the subtle actions of a character reciting poetry and another character's slight shift in gaze. Therefore, the variation between the first and last frame is small.",
+    "ff_desc": "Medium close-up, eye-level shot. Inside the resplendent Yunyi Hall, a young girl in a plain lavender palace dress is kneeling on the floor, facing forward with a calm expression. Before her, a middle-aged monarch in a bright yellow dragon robe is seated on a dragon throne, his face partially obscured by a beaded curtain as he looks slightly up.",
+    "ff_vis_char_idxs": [
+        0,
+        2
+    ],
+    "lf_desc": "Medium close-up, eye-level shot. Inside the resplendent Yunyi Hall, the young girl in a plain lavender palace dress remains kneeling on the floor, her calm expression unchanged. The middle-aged monarch in a bright yellow dragon robe is still seated on the dragon throne, his gaze now fixed on her from behind the beaded curtain.",
+    "lf_vis_char_idxs": [
+        0,
+        2
+    ],
+    "motion_desc": "Static camera. The young girl in a plain lavender palace dress kneels and recites poetry, maintaining a calm expression. The middle-aged monarch in a bright yellow dragon robe, seated on the throne, looks up slightly and fixes his gaze on her.",
+    "audio_desc": ""
+}

@@ -13,7 +13,8 @@ class AestheticEvaluator(BaseEvaluator):
 
         VGO_HUB_ROOT = "vistorybench/bench/quality/aesthetic"
         weight_path = f'{self.pretrain_path}/aesthetic_predictor/aesthetic_predictor_v2_5.pth'
-        self.torch_dtype = torch.float16
+        # Use float32 on CPU (float16 not supported for LayerNorm on CPU)
+        self.torch_dtype = torch.float32 if self.device.type == 'cpu' else torch.float16
 
         aesthetic_predictor_v2_5, _ = torch.hub.load(
             os.path.join(VGO_HUB_ROOT, "aesthetic-predictor-v2-5"),

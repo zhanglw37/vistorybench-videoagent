@@ -1,0 +1,40 @@
+{"call_id": "cb5e24b6-d011-4ece-94b0-809c0a68a75d", "stage": "image_generator.character_portraits", "model": null, "status": "started", "metadata": {"pending": 5}, "timestamp": 1764440836.4726326}
+{"call_id": "cb5e24b6-d011-4ece-94b0-809c0a68a75d", "status": "completed", "metadata": {"generated": 5}, "timestamp": 1764440878.5598962}
+{"call_id": "39ba92b9-e26a-4a8d-ac1c-0cd95bf168ec", "stage": "storyboard.decompose", "model": null, "status": "started", "metadata": {"shot_idx": 0}, "timestamp": 1764440878.5705245}
+{"call_id": "c95a91e9-de1e-4fe5-abae-95c2ff4149d7", "stage": "storyboard.decompose", "model": null, "status": "started", "metadata": {"shot_idx": 1}, "timestamp": 1764440878.5715258}
+{"call_id": "3bf497e4-156d-4586-8de1-ad1e9a770e47", "stage": "storyboard.decompose", "model": null, "status": "started", "metadata": {"shot_idx": 2}, "timestamp": 1764440878.5725265}
+{"call_id": "a6d1ae78-c61d-4d71-a24b-2a81665830e1", "stage": "storyboard.decompose", "model": null, "status": "started", "metadata": {"shot_idx": 3}, "timestamp": 1764440878.5735269}
+{"call_id": "ad6dee8d-2516-4ddb-a822-e8397e0fa65e", "stage": "storyboard.decompose", "model": null, "status": "started", "metadata": {"shot_idx": 4}, "timestamp": 1764440878.5745277}
+{"call_id": "81392156-efb6-44c9-a858-c6efd3fe6ba1", "stage": "storyboard.decompose", "model": null, "status": "started", "metadata": {"shot_idx": 5}, "timestamp": 1764440878.575526}
+{"call_id": "98ca0225-7f05-484e-a1d8-6338638de7d9", "stage": "storyboard.decompose", "model": null, "status": "started", "metadata": {"shot_idx": 6}, "timestamp": 1764440878.575526}
+{"call_id": "3110edae-8a14-49cf-a89f-bfdf891a598f", "stage": "storyboard.decompose", "model": null, "status": "started", "metadata": {"shot_idx": 7}, "timestamp": 1764440878.5765266}
+{"call_id": "39bd2f83-0236-40f8-9f94-891254f3d18f", "stage": "storyboard.decompose", "model": null, "status": "started", "metadata": {"shot_idx": 8}, "timestamp": 1764440878.5775259}
+{"call_id": "fe2b44f3-a55c-4567-a802-d33824dbd625", "stage": "storyboard.decompose", "model": null, "status": "started", "metadata": {"shot_idx": 9}, "timestamp": 1764440878.5775259}
+{"call_id": "9fb475c3-fb7d-4504-a2e9-83f5d0501294", "stage": "storyboard.decompose", "model": null, "status": "started", "metadata": {"shot_idx": 10}, "timestamp": 1764440878.578556}
+{"call_id": "002691e2-e605-4bfe-8d9a-d89acdbecb9a", "stage": "storyboard.decompose", "model": null, "status": "started", "metadata": {"shot_idx": 11}, "timestamp": 1764440878.5795603}
+{"call_id": "83c24922-9e92-4d8b-a34f-29c512b98cb0", "stage": "storyboard.decompose", "model": null, "status": "started", "metadata": {"shot_idx": 12}, "timestamp": 1764440878.5795603}
+{"call_id": "174ede1c-3db4-4af9-8e5d-201240184b98", "stage": "storyboard.decompose", "model": null, "status": "started", "metadata": {"shot_idx": 13}, "timestamp": 1764440878.580884}
+{"call_id": "b5bb2e4e-3e58-47a3-86ef-81be2e435b38", "stage": "storyboard.decompose", "model": null, "status": "started", "metadata": {"shot_idx": 14}, "timestamp": 1764440878.580884}
+{"call_id": "5046f38b-c4bc-4186-8bd4-1379c2a428c0", "stage": "storyboard.decompose", "model": null, "status": "started", "metadata": {"shot_idx": 15}, "timestamp": 1764440878.5818877}
+{"call_id": "90f5e8a6-9de5-4f38-bce6-f5299f1058fe", "stage": "storyboard.decompose", "model": null, "status": "started", "metadata": {"shot_idx": 16}, "timestamp": 1764440878.5818877}
+{"call_id": "3bf497e4-156d-4586-8de1-ad1e9a770e47", "status": "completed", "metadata": {"shot_idx": 2}, "timestamp": 1764440893.4328275}
+{"call_id": "a6d1ae78-c61d-4d71-a24b-2a81665830e1", "status": "completed", "metadata": {"shot_idx": 3}, "timestamp": 1764440893.440827}
+{"call_id": "002691e2-e605-4bfe-8d9a-d89acdbecb9a", "status": "completed", "metadata": {"shot_idx": 11}, "timestamp": 1764440894.2706432}
+{"call_id": "ad6dee8d-2516-4ddb-a822-e8397e0fa65e", "status": "completed", "metadata": {"shot_idx": 4}, "timestamp": 1764440894.4906788}
+{"call_id": "90f5e8a6-9de5-4f38-bce6-f5299f1058fe", "status": "completed", "metadata": {"shot_idx": 16}, "timestamp": 1764440894.891118}
+{"call_id": "81392156-efb6-44c9-a858-c6efd3fe6ba1", "status": "completed", "metadata": {"shot_idx": 5}, "timestamp": 1764440895.7209933}
+{"call_id": "174ede1c-3db4-4af9-8e5d-201240184b98", "status": "completed", "metadata": {"shot_idx": 13}, "timestamp": 1764440895.9213064}
+{"call_id": "83c24922-9e92-4d8b-a34f-29c512b98cb0", "status": "completed", "metadata": {"shot_idx": 12}, "timestamp": 1764440895.9559104}
+{"call_id": "3110edae-8a14-49cf-a89f-bfdf891a598f", "status": "completed", "metadata": {"shot_idx": 7}, "timestamp": 1764440896.4841385}
+{"call_id": "c95a91e9-de1e-4fe5-abae-95c2ff4149d7", "status": "completed", "metadata": {"shot_idx": 1}, "timestamp": 1764440896.5859845}
+{"call_id": "98ca0225-7f05-484e-a1d8-6338638de7d9", "status": "completed", "metadata": {"shot_idx": 6}, "timestamp": 1764440897.9361842}
+{"call_id": "5046f38b-c4bc-4186-8bd4-1379c2a428c0", "status": "completed", "metadata": {"shot_idx": 15}, "timestamp": 1764440898.6240785}
+{"call_id": "39ba92b9-e26a-4a8d-ac1c-0cd95bf168ec", "status": "completed", "metadata": {"shot_idx": 0}, "timestamp": 1764440898.8929417}
+{"call_id": "9fb475c3-fb7d-4504-a2e9-83f5d0501294", "status": "completed", "metadata": {"shot_idx": 10}, "timestamp": 1764440899.1706717}
+{"call_id": "39bd2f83-0236-40f8-9f94-891254f3d18f", "status": "completed", "metadata": {"shot_idx": 8}, "timestamp": 1764440899.385387}
+{"call_id": "b5bb2e4e-3e58-47a3-86ef-81be2e435b38", "status": "completed", "metadata": {"shot_idx": 14}, "timestamp": 1764440901.5779805}
+{"call_id": "fe2b44f3-a55c-4567-a802-d33824dbd625", "status": "completed", "metadata": {"shot_idx": 9}, "timestamp": 1764440902.2504184}
+{"call_id": "1494aea7-53eb-4059-b3ad-a2ada8865d41", "stage": "camera_tree.orchestrator", "model": null, "status": "started", "metadata": {}, "timestamp": 1764440902.2514238}
+{"call_id": "1494aea7-53eb-4059-b3ad-a2ada8865d41", "status": "completed", "metadata": {"cameras": 17, "parallel_groups": 17, "conversation_turns": 39}, "timestamp": 1764440902.2524247}
+{"call_id": "6249e741-4fcb-4899-aac9-d35ccabe0254", "stage": "reference_image_selector.first_frame", "model": null, "status": "started", "metadata": {"shot_idx": 0}, "timestamp": 1764440902.2537575}
+{"call_id": "6249e741-4fcb-4899-aac9-d35ccabe0254", "status": "completed", "metadata": {"shot_idx": 0}, "timestamp": 1764440946.2277524}

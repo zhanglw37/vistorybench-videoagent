@@ -1,0 +1,22 @@
+{
+    "idx": 11,
+    "is_last": false,
+    "cam_idx": 11,
+    "visual_desc": "The Emperor sits on the dragon throne, his face hidden behind the beaded curtain. Zhen Huan and Shen Meizhuang kneel before him, looking tense.\nSetting: Daytime, inside the Yunyi Hall of the Changchun Palace. The hall is resplendent, with the Emperor seated on the dragon throne, a beaded curtain obscuring his face. The atmosphere is solemn.\nCamera: Full shot, low-angle shot",
+    "variation_type": "small",
+    "variation_reason": "This is a completely static shot. There is no camera movement and no movement of elements within the frame. Therefore, the first and last frames are identical, resulting in a small variation.",
+    "ff_desc": "A low-angle full shot from within the resplendent Yunyi Hall. In the background, the Emperor is seated on an ornate dragon throne, his face partially hidden behind a beaded curtain. In the foreground, two women kneel on the floor, facing the throne. The woman on the left wears a plain lavender palace dress, and the woman next to her wears a rose-purple one. Both have tense expressions. The hall is brightly lit, but the atmosphere is solemn.",
+    "ff_vis_char_idxs": [
+        0,
+        1,
+        2
+    ],
+    "lf_desc": "A low-angle full shot from within the resplendent Yunyi Hall. In the background, the Emperor remains seated on the ornate dragon throne, his face still partially hidden behind the beaded curtain. In the foreground, the two women are still kneeling on the floor, facing the throne. The woman in the plain lavender palace dress and the woman in the rose-purple one both maintain their tense expressions. The hall is brightly lit, and the atmosphere remains solemn.",
+    "lf_vis_char_idxs": [
+        0,
+        1,
+        2
+    ],
+    "motion_desc": "The camera is static, and there is no movement within the frame. The man in the bright yellow dragon robe remains seated, and the two women, one in a plain lavender palace dress and the other in a rose-purple palace dress, remain kneeling.",
+    "audio_desc": ""
+}

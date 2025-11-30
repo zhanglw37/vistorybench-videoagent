@@ -1,0 +1,14 @@
+{
+  "shot_idx": 11,
+  "frame_type": "first_frame",
+  "accepted_attempt": 1,
+  "total_attempts": 1,
+  "clip_similarity": null,
+  "clip_threshold": null,
+  "reference_frame_path": ".working_dir\\script2video_Camel\\20251130_022715\\shots\\11\\new_camera_11.png",
+  "reference_signature_available": false,
+  "status": "accepted",
+  "llm_decision": null,
+  "timestamp": 1764443829.37499,
+  "image_path": ".working_dir\\script2video_Camel\\20251130_022715\\shots\\11\\first_frame.png"
+}

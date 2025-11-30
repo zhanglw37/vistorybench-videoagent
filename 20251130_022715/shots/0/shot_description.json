@@ -1,0 +1,18 @@
+{
+    "idx": 0,
+    "is_last": false,
+    "cam_idx": 0,
+    "visual_desc": "Zhen Huan sits at the dressing table, lost in thought, holding a jade hairpin in her hand, her gaze fixed outside the window.\nSetting: Early morning, in Zhen Huan's boudoir, the window slightly ajar, sunlight streaming into the room. The bed is neat, and simple jewelry is placed on the dressing table. A landscape painting hangs on the wall, creating a peaceful and warm atmosphere.\nCamera: Medium shot, eye level shot",
+    "variation_type": "small",
+    "variation_reason": "This is a static shot with no camera movement or on-screen action. The composition, character position, and overall visual state are identical in the first and last frames, resulting in negligible variation.",
+    "ff_desc": "Medium shot at eye level. In a peaceful boudoir filled with early morning sunlight streaming from a slightly ajar window, a young woman in a plain lavender palace dress sits at a dressing table. She is in profile, her gaze fixed on the window. She holds a jade hairpin in her hand. The room is tidy, with a landscape painting on the wall and simple jewelry on the dressing table.",
+    "ff_vis_char_idxs": [
+        0
+    ],
+    "lf_desc": "Medium shot at eye level. The composition remains unchanged. The young woman in the plain lavender palace dress is still seated at the dressing table, holding the jade hairpin. She remains in profile, her contemplative gaze still directed out the window. The room is peaceful, bathed in the same morning light.",
+    "lf_vis_char_idxs": [
+        0
+    ],
+    "motion_desc": "The camera is static. There is no discernible movement from the camera or the elements within the frame. The young woman in the plain lavender palace dress remains perfectly still, lost in thought.",
+    "audio_desc": ""
+}

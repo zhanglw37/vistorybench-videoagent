@@ -1,0 +1,20 @@
+{
+    "idx": 10,
+    "is_last": false,
+    "cam_idx": 10,
+    "visual_desc": "Zhen Huan walks up to An Lingrong, looking concerned as she removes a pair of earrings from her own ears and hands them to An Lingrong, who looks surprised, tears in her eyes.\nSetting: Daytime, outside the Yunyi Hall of the Changchun Palace. Porcelain shards are scattered on the ground. The surrounding candidates watch with mixed expressions as Zhen Huan and An Lingrong interact.\nCamera: Medium shot, eye level shot",
+    "variation_type": "small",
+    "variation_reason": "The camera remains static, and the variation is confined to the characters' movements, change in proximity, and evolving emotional expressions within the established medium shot. The core composition of the frame does not significantly change.",
+    "ff_desc": "Medium shot at eye level. Outside the Yunyi Hall, with porcelain shards scattered on the ground. A young woman in a plain pink palace dress stands amidst the debris, looking distressed. A short distance away, another young woman in a plain lavender palace dress stands, looking at her with a concerned expression, wearing a pair of earrings. In the background, other candidates observe the scene.",
+    "ff_vis_char_idxs": [
+        0,
+        3
+    ],
+    "lf_desc": "Medium shot at eye level. Outside the Yunyi Hall. The woman in the lavender dress now stands very close to the woman in the pink dress. Her hand is extended, holding a pair of earrings she has just taken off. The woman in the pink dress looks at her with a surprised expression, her eyes welling up with tears. Other candidates remain in the background.",
+    "lf_vis_char_idxs": [
+        0,
+        3
+    ],
+    "motion_desc": "Static camera. The woman in the plain lavender palace dress walks toward the woman in the plain pink palace dress. She then removes a pair of earrings from her own ears and extends her hand to give them to the woman in the pink dress. The expression of the woman in the pink dress changes to surprise, and tears form in her eyes.",
+    "audio_desc": ""
+}

@@ -1,0 +1,13 @@
+{
+    "reference_image_path_and_text_pairs": [
+        [
+            ".working_dir\\script2video_Camel\\20251130_022715\\character_portraits\\0_Zhen Huan\\front.png",
+            "A front view portrait of Zhen Huan."
+        ],
+        [
+            ".working_dir\\script2video_Camel\\20251130_022715\\character_portraits\\0_Zhen Huan\\side.png",
+            "A side view portrait of Zhen Huan."
+        ]
+    ],
+    "text_prompt": "Create an image following the given description: Medium shot at eye level. In a peaceful boudoir filled with early morning sunlight streaming from a slightly ajar window, a young woman sits at a dressing table. She is in profile, her gaze fixed on the window. She holds a jade hairpin in her hand. The room is tidy, with a landscape painting on the wall and simple jewelry on the dressing table. The woman's appearance and her plain lavender palace dress should reference Image 0. The woman's profile pose should reference Image 1."
+}

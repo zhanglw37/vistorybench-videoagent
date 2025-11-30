@@ -1,0 +1,20 @@
+{
+    "idx": 8,
+    "is_last": false,
+    "cam_idx": 8,
+    "visual_desc": "Xia Yuejing, adorned with lavish jewelry, looks furious as she points at An Lingrong. An Lingrong, dressed in plain palace attire, appears aggrieved, her eyes brimming with tears.\nSetting: Daytime, outside the Yunyi Hall of the Changchun Palace. Porcelain shards are scattered on the ground. The surrounding candidates look on in surprise, watching the altercation.\nCamera: Full shot, eye level shot",
+    "variation_type": "small",
+    "variation_reason": "This is a static shot. There is no camera movement, and the characters remain in their initial confrontational poses. The first frame and the last frame are virtually identical, so the variation is small.",
+    "ff_desc": "Full shot at eye level, set during the daytime outside the Yunyi Hall of the Changchun Palace. Porcelain shards are scattered on the ground. In the frame, Xia Yuejing, adorned with lavish jewelry and a pink palace dress, stands furiously, pointing an accusatory finger at An Lingrong. An Lingrong, wearing a plain pink palace dress, stands opposite her with an aggrieved expression, her eyes filled with tears. They are surrounded by other candidates who are looking on with surprised expressions.",
+    "ff_vis_char_idxs": [
+        3,
+        4
+    ],
+    "lf_desc": "Full shot at eye level, with the scene remaining unchanged. It's daytime outside the Yunyi Hall, with porcelain shards still on the ground. Xia Yuejing, in her lavish jewelry and pink dress, maintains her furious pose, her finger still pointed at An Lingrong. An Lingrong, in her plain attire, continues to stand with an aggrieved, tearful expression. The surrounding candidates remain in their positions, observing the confrontation with surprise.",
+    "lf_vis_char_idxs": [
+        3,
+        4
+    ],
+    "motion_desc": "The camera is static, holding on the tense scene. There is no movement from the characters; it is a frozen moment of confrontation. The girl adorned with lavish jewelry maintains her furious posture, pointing at the girl in a plain pink palace dress. The latter holds her aggrieved and tearful expression. The surrounding onlookers also remain still.",
+    "audio_desc": ""
+}

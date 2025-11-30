@@ -1,0 +1,24 @@
+{
+    "idx": 9,
+    "is_last": false,
+    "cam_idx": 9,
+    "visual_desc": "An Lingrong wears a plain palace dress with a simple silver hairpin, looking aggrieved, her eyes red and on the verge of tears.\nSetting: Daytime, outside the Yunyi Hall of the Changchun Palace. Porcelain shards are scattered on the ground. The surrounding candidates watch with mixed expressions.\nCamera: Medium close up, eye level shot",
+    "variation_type": "small",
+    "variation_reason": "This is a completely static shot with no camera or character movement. The first frame and the last frame are identical, resulting in minimal variation.",
+    "ff_desc": "A medium close-up, eye-level shot of a young woman, An Lingrong, looking aggrieved. She is wearing a plain palace dress with a simple silver hairpin in her hair. Her eyes are red and appear to be on the verge of tears. The scene is set during the day, outside the Yunyi Hall of the Changchun Palace, with porcelain shards scattered on the ground. In the background, other candidates are visible, observing the scene with mixed expressions.",
+    "ff_vis_char_idxs": [
+        0,
+        1,
+        3,
+        4
+    ],
+    "lf_desc": "A medium close-up, eye-level shot of a young woman, An Lingrong, looking aggrieved. She is wearing a plain palace dress with a simple silver hairpin in her hair. Her eyes are red and appear to be on the verge of tears. The scene is set during the day, outside the Yunyi Hall of the Changchun Palace, with porcelain shards scattered on the ground. In the background, other candidates are visible, observing the scene with mixed expressions.",
+    "lf_vis_char_idxs": [
+        0,
+        1,
+        3,
+        4
+    ],
+    "motion_desc": "Static shot. There is no camera movement and no movement from any elements within the frame. The young woman in the plain pink palace dress remains still.",
+    "audio_desc": ""
+}

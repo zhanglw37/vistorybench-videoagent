@@ -14,8 +14,8 @@ from vistorybench.bench.base_evaluator import BaseEvaluator
 from .csd.csd_model import CSD_CLIP
 from vistorybench.dataset_loader.read_outputs import load_outputs
 
-def load_csd(w_path):
-    csd_image_encoder = CSD_CLIP(only_global_token=True)
+def load_csd(w_path, device='cpu'):
+    csd_image_encoder = CSD_CLIP(only_global_token=True, device=device)
     state_dict = torch.load(w_path, map_location="cpu")
     csd_image_encoder.load_state_dict(state_dict, strict=False)
     csd_image_encoder.eval()
@@ -37,7 +37,7 @@ class CSDEvaluator(BaseEvaluator):
         self.csd_mean = [0.48145466, 0.4578275, 0.40821073]
         self.csd_std = [0.26862954, 0.26130258, 0.27577711]
 
-        self.csd_encoder = load_csd(csd_model_path).to(self.device)
+        self.csd_encoder = load_csd(csd_model_path, device=self.device).to(self.device)
 
     def _preprocess(self, image: Image.Image) -> torch.Tensor:
         image_array = np.array(image).astype(np.float32) / 255.0

@@ -1,0 +1,18 @@
+{
+    "idx": 3,
+    "is_last": false,
+    "cam_idx": 3,
+    "visual_desc": "Zhen Huan stands among the candidates, dressed in a light green palace dress with a white hibiscus and jade hairpin, her expression calm, contrasting sharply with the lavishly dressed candidates around her.\nSetting: Daytime, the square of the Forbidden City. The sunlight is bright, and the candidates in their opulent attire, glittering with jewels, form a stark contrast to Zhen Huan's plain appearance.\nCamera: Medium shot, side angle shot",
+    "variation_type": "small",
+    "variation_reason": "This is a static shot with no camera movement or character action. The first and last frames are identical, representing the minimum possible degree of change. Therefore, the variation type is small.",
+    "ff_desc": "Medium side-angle shot. In the bright daylight of the Forbidden City square, Zhen Huan stands among a group of other palace candidates. She is positioned to one side, wearing a light green palace dress with a white hibiscus and jade hairpin. Her expression is calm. The surrounding candidates are in opulent, jewel-adorned attire, creating a strong visual contrast.",
+    "ff_vis_char_idxs": [
+        0
+    ],
+    "lf_desc": "Medium side-angle shot. In the bright daylight of the Forbidden City square, Zhen Huan stands among a group of other palace candidates. She is positioned to one side, wearing a light green palace dress with a white hibiscus and jade hairpin. Her expression is calm. The surrounding candidates are in opulent, jewel-adorned attire, creating a strong visual contrast.",
+    "lf_vis_char_idxs": [
+        0
+    ],
+    "motion_desc": "The camera is static. There is no movement from any of the characters within the frame; they all remain standing in their positions.",
+    "audio_desc": ""
+}

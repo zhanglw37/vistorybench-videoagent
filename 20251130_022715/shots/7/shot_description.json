@@ -1,0 +1,20 @@
+{
+    "idx": 7,
+    "is_last": false,
+    "cam_idx": 7,
+    "visual_desc": "Zhen Huan and Shen Meizhuang stand facing each other, speaking softly. Shen Meizhuang looks slightly nervous, while Zhen Huan appears calm, trying to comfort her.\nSetting: Daytime, outside the Yunyi Hall of the Changchun Palace. The palace's shadows fall on the ground, creating a cool shade. Other candidates wait nearby.\nCamera: Medium close up, eye level shot",
+    "variation_type": "small",
+    "variation_reason": "Compared to the first frame, there are only minor changes in the characters' expressions and postures as they converse. The camera and overall composition remain static, thus the variation type is small.",
+    "ff_desc": "Medium close-up, eye-level shot. In the cool shade cast by palace shadows outside the Yunyi Hall, Zhen Huan and Shen Meizhuang stand facing each other. Zhen Huan has a calm expression, while Shen Meizhuang appears slightly nervous. Other candidates are visible in the background.",
+    "ff_vis_char_idxs": [
+        0,
+        1
+    ],
+    "lf_desc": "Medium close-up, eye-level shot. In the same setting, Zhen Huan and Shen Meizhuang remain standing opposite each other. Zhen Huan's expression is still calm and comforting, while Shen Meizhuang's look of nervousness persists. The composition and background are unchanged.",
+    "lf_vis_char_idxs": [
+        0,
+        1
+    ],
+    "motion_desc": "Static camera. The woman in the plain lavender palace dress and the woman in the rose-purple palace dress are speaking softly to each other. Their movements are minimal, consisting of subtle changes in facial expression and lip movements associated with their conversation. The woman in the lavender dress appears to be comforting the nervous woman in the rose-purple dress.",
+    "audio_desc": ""
+}
